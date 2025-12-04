@@ -1,0 +1,4692 @@
+[
+  {
+    "iteration": 1,
+    "timestamp": {
+      "secs_since_epoch": 1764863345,
+      "nanos_since_epoch": 311214079
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "timestamp": {
+      "secs_since_epoch": 1764863345,
+      "nanos_since_epoch": 835727752
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "timestamp": {
+      "secs_since_epoch": 1764863347,
+      "nanos_since_epoch": 133462284
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 1,
+    "timestamp": {
+      "secs_since_epoch": 1764863347,
+      "nanos_since_epoch": 633924946
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "timestamp": {
+      "secs_since_epoch": 1764863355,
+      "nanos_since_epoch": 310859475
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "timestamp": {
+      "secs_since_epoch": 1764863355,
+      "nanos_since_epoch": 835129596
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "timestamp": {
+      "secs_since_epoch": 1764863357,
+      "nanos_since_epoch": 149249247
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.75 °C"
+      }
+    }
+  },
+  {
+    "iteration": 2,
+    "timestamp": {
+      "secs_since_epoch": 1764863357,
+      "nanos_since_epoch": 649482411
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 3,
+    "timestamp": {
+      "secs_since_epoch": 1764863365,
+      "nanos_since_epoch": 310842537
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 3,
+    "timestamp": {
+      "secs_since_epoch": 1764863365,
+      "nanos_since_epoch": 835113132
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 3,
+    "timestamp": {
+      "secs_since_epoch": 1764863367,
+      "nanos_since_epoch": 133634997
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 3,
+    "timestamp": {
+      "secs_since_epoch": 1764863367,
+      "nanos_since_epoch": 634009542
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 4,
+    "timestamp": {
+      "secs_since_epoch": 1764863375,
+      "nanos_since_epoch": 310935504
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 4,
+    "timestamp": {
+      "secs_since_epoch": 1764863375,
+      "nanos_since_epoch": 835134622
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 4,
+    "timestamp": {
+      "secs_since_epoch": 1764863377,
+      "nanos_since_epoch": 149250589
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 4,
+    "timestamp": {
+      "secs_since_epoch": 1764863377,
+      "nanos_since_epoch": 649477233
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 5,
+    "timestamp": {
+      "secs_since_epoch": 1764863385,
+      "nanos_since_epoch": 310966772
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 5,
+    "timestamp": {
+      "secs_since_epoch": 1764863385,
+      "nanos_since_epoch": 835060091
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 5,
+    "timestamp": {
+      "secs_since_epoch": 1764863387,
+      "nanos_since_epoch": 133374407
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 5,
+    "timestamp": {
+      "secs_since_epoch": 1764863387,
+      "nanos_since_epoch": 633785991
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 6,
+    "timestamp": {
+      "secs_since_epoch": 1764863395,
+      "nanos_since_epoch": 432610951
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 68.9%"
+      }
+    }
+  },
+  {
+    "iteration": 6,
+    "timestamp": {
+      "secs_since_epoch": 1764863395,
+      "nanos_since_epoch": 956932814
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 6,
+    "timestamp": {
+      "secs_since_epoch": 1764863397,
+      "nanos_since_epoch": 245303250
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 6,
+    "timestamp": {
+      "secs_since_epoch": 1764863397,
+      "nanos_since_epoch": 745543624
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 7,
+    "timestamp": {
+      "secs_since_epoch": 1764863405,
+      "nanos_since_epoch": 436281648
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 7,
+    "timestamp": {
+      "secs_since_epoch": 1764863406,
+      "nanos_since_epoch": 84973897
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 7,
+    "timestamp": {
+      "secs_since_epoch": 1764863407,
+      "nanos_since_epoch": 389237135
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 7,
+    "timestamp": {
+      "secs_since_epoch": 1764863407,
+      "nanos_since_epoch": 889441977
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 8,
+    "timestamp": {
+      "secs_since_epoch": 1764863415,
+      "nanos_since_epoch": 310845599
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 8,
+    "timestamp": {
+      "secs_since_epoch": 1764863415,
+      "nanos_since_epoch": 835096978
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 8,
+    "timestamp": {
+      "secs_since_epoch": 1764863417,
+      "nanos_since_epoch": 149253425
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 8,
+    "timestamp": {
+      "secs_since_epoch": 1764863417,
+      "nanos_since_epoch": 649480412
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 9,
+    "timestamp": {
+      "secs_since_epoch": 1764863425,
+      "nanos_since_epoch": 310851894
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 9,
+    "timestamp": {
+      "secs_since_epoch": 1764863425,
+      "nanos_since_epoch": 835038152
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 9,
+    "timestamp": {
+      "secs_since_epoch": 1764863427,
+      "nanos_since_epoch": 133605342
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 9,
+    "timestamp": {
+      "secs_since_epoch": 1764863427,
+      "nanos_since_epoch": 633986300
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 10,
+    "timestamp": {
+      "secs_since_epoch": 1764863435,
+      "nanos_since_epoch": 310901468
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 10,
+    "timestamp": {
+      "secs_since_epoch": 1764863435,
+      "nanos_since_epoch": 835201560
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 10,
+    "timestamp": {
+      "secs_since_epoch": 1764863437,
+      "nanos_since_epoch": 149607195
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.81 °C"
+      }
+    }
+  },
+  {
+    "iteration": 10,
+    "timestamp": {
+      "secs_since_epoch": 1764863437,
+      "nanos_since_epoch": 650434913
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 11,
+    "timestamp": {
+      "secs_since_epoch": 1764863445,
+      "nanos_since_epoch": 312611903
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 11,
+    "timestamp": {
+      "secs_since_epoch": 1764863445,
+      "nanos_since_epoch": 837092507
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 11,
+    "timestamp": {
+      "secs_since_epoch": 1764863446,
+      "nanos_since_epoch": 374543853
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "InvalidData"
+      }
+    }
+  },
+  {
+    "iteration": 11,
+    "timestamp": {
+      "secs_since_epoch": 1764863446,
+      "nanos_since_epoch": 875224208
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 12,
+    "timestamp": {
+      "secs_since_epoch": 1764863455,
+      "nanos_since_epoch": 312226902
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 12,
+    "timestamp": {
+      "secs_since_epoch": 1764863455,
+      "nanos_since_epoch": 836674403
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 12,
+    "timestamp": {
+      "secs_since_epoch": 1764863456,
+      "nanos_since_epoch": 374565499
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "InvalidData"
+      }
+    }
+  },
+  {
+    "iteration": 12,
+    "timestamp": {
+      "secs_since_epoch": 1764863456,
+      "nanos_since_epoch": 874762630
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 13,
+    "timestamp": {
+      "secs_since_epoch": 1764863465,
+      "nanos_since_epoch": 311409559
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 13,
+    "timestamp": {
+      "secs_since_epoch": 1764863465,
+      "nanos_since_epoch": 835937117
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 13,
+    "timestamp": {
+      "secs_since_epoch": 1764863466,
+      "nanos_since_epoch": 382480869
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "InvalidData"
+      }
+    }
+  },
+  {
+    "iteration": 13,
+    "timestamp": {
+      "secs_since_epoch": 1764863466,
+      "nanos_since_epoch": 883144280
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 14,
+    "timestamp": {
+      "secs_since_epoch": 1764863475,
+      "nanos_since_epoch": 434577069
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.1%"
+      }
+    }
+  },
+  {
+    "iteration": 14,
+    "timestamp": {
+      "secs_since_epoch": 1764863475,
+      "nanos_since_epoch": 958980068
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 14,
+    "timestamp": {
+      "secs_since_epoch": 1764863476,
+      "nanos_since_epoch": 502510898
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "InvalidData"
+      }
+    }
+  },
+  {
+    "iteration": 14,
+    "timestamp": {
+      "secs_since_epoch": 1764863477,
+      "nanos_since_epoch": 2714017
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 15,
+    "timestamp": {
+      "secs_since_epoch": 1764863485,
+      "nanos_since_epoch": 311159687
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 15,
+    "timestamp": {
+      "secs_since_epoch": 1764863485,
+      "nanos_since_epoch": 835742639
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 15,
+    "timestamp": {
+      "secs_since_epoch": 1764863487,
+      "nanos_since_epoch": 133250399
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 15,
+    "timestamp": {
+      "secs_since_epoch": 1764863487,
+      "nanos_since_epoch": 633480688
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 16,
+    "timestamp": {
+      "secs_since_epoch": 1764863495,
+      "nanos_since_epoch": 312284084
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.1%"
+      }
+    }
+  },
+  {
+    "iteration": 16,
+    "timestamp": {
+      "secs_since_epoch": 1764863495,
+      "nanos_since_epoch": 836628560
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 16,
+    "timestamp": {
+      "secs_since_epoch": 1764863497,
+      "nanos_since_epoch": 149235498
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.44 °C"
+      }
+    }
+  },
+  {
+    "iteration": 16,
+    "timestamp": {
+      "secs_since_epoch": 1764863497,
+      "nanos_since_epoch": 649439148
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 17,
+    "timestamp": {
+      "secs_since_epoch": 1764863505,
+      "nanos_since_epoch": 434569236
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.1%"
+      }
+    }
+  },
+  {
+    "iteration": 17,
+    "timestamp": {
+      "secs_since_epoch": 1764863505,
+      "nanos_since_epoch": 958864266
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 17,
+    "timestamp": {
+      "secs_since_epoch": 1764863507,
+      "nanos_since_epoch": 261700824
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.56 °C"
+      }
+    }
+  },
+  {
+    "iteration": 17,
+    "timestamp": {
+      "secs_since_epoch": 1764863507,
+      "nanos_since_epoch": 762090271
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 18,
+    "timestamp": {
+      "secs_since_epoch": 1764863515,
+      "nanos_since_epoch": 310914899
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.7°C, Hum: 69.1%"
+      }
+    }
+  },
+  {
+    "iteration": 18,
+    "timestamp": {
+      "secs_since_epoch": 1764863515,
+      "nanos_since_epoch": 835178459
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 18,
+    "timestamp": {
+      "secs_since_epoch": 1764863517,
+      "nanos_since_epoch": 149612769
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.62 °C"
+      }
+    }
+  },
+  {
+    "iteration": 18,
+    "timestamp": {
+      "secs_since_epoch": 1764863517,
+      "nanos_since_epoch": 649985011
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 19,
+    "timestamp": {
+      "secs_since_epoch": 1764863525,
+      "nanos_since_epoch": 310963234
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.8°C, Hum: 69.1%"
+      }
+    }
+  },
+  {
+    "iteration": 19,
+    "timestamp": {
+      "secs_since_epoch": 1764863525,
+      "nanos_since_epoch": 835124041
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 19,
+    "timestamp": {
+      "secs_since_epoch": 1764863527,
+      "nanos_since_epoch": 134060656
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.62 °C"
+      }
+    }
+  },
+  {
+    "iteration": 19,
+    "timestamp": {
+      "secs_since_epoch": 1764863527,
+      "nanos_since_epoch": 634396114
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 20,
+    "timestamp": {
+      "secs_since_epoch": 1764863535,
+      "nanos_since_epoch": 311177856
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.8°C, Hum: 69.1%"
+      }
+    }
+  },
+  {
+    "iteration": 20,
+    "timestamp": {
+      "secs_since_epoch": 1764863535,
+      "nanos_since_epoch": 835551995
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 20,
+    "timestamp": {
+      "secs_since_epoch": 1764863537,
+      "nanos_since_epoch": 149472603
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.69 °C"
+      }
+    }
+  },
+  {
+    "iteration": 20,
+    "timestamp": {
+      "secs_since_epoch": 1764863537,
+      "nanos_since_epoch": 649675660
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 21,
+    "timestamp": {
+      "secs_since_epoch": 1764863545,
+      "nanos_since_epoch": 312156167
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.8°C, Hum: 69.6%"
+      }
+    }
+  },
+  {
+    "iteration": 21,
+    "timestamp": {
+      "secs_since_epoch": 1764863545,
+      "nanos_since_epoch": 836594617
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 21,
+    "timestamp": {
+      "secs_since_epoch": 1764863547,
+      "nanos_since_epoch": 133644256
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.62 °C"
+      }
+    }
+  },
+  {
+    "iteration": 21,
+    "timestamp": {
+      "secs_since_epoch": 1764863547,
+      "nanos_since_epoch": 633994110
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 22,
+    "timestamp": {
+      "secs_since_epoch": 1764863555,
+      "nanos_since_epoch": 558546111
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "Timeout"
+      }
+    }
+  },
+  {
+    "iteration": 22,
+    "timestamp": {
+      "secs_since_epoch": 1764863556,
+      "nanos_since_epoch": 82809260
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 60%"
+      }
+    }
+  },
+  {
+    "iteration": 22,
+    "timestamp": {
+      "secs_since_epoch": 1764863557,
+      "nanos_since_epoch": 373242900
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.69 °C"
+      }
+    }
+  },
+  {
+    "iteration": 22,
+    "timestamp": {
+      "secs_since_epoch": 1764863557,
+      "nanos_since_epoch": 873473345
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 23,
+    "timestamp": {
+      "secs_since_epoch": 1764863565,
+      "nanos_since_epoch": 312185983
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.8°C, Hum: 70.5%"
+      }
+    }
+  },
+  {
+    "iteration": 23,
+    "timestamp": {
+      "secs_since_epoch": 1764863565,
+      "nanos_since_epoch": 836662799
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 61%"
+      }
+    }
+  },
+  {
+    "iteration": 23,
+    "timestamp": {
+      "secs_since_epoch": 1764863567,
+      "nanos_since_epoch": 137737556
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.75 °C"
+      }
+    }
+  },
+  {
+    "iteration": 23,
+    "timestamp": {
+      "secs_since_epoch": 1764863567,
+      "nanos_since_epoch": 638605268
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 24,
+    "timestamp": {
+      "secs_since_epoch": 1764863575,
+      "nanos_since_epoch": 310892671
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.8°C, Hum: 71.3%"
+      }
+    }
+  },
+  {
+    "iteration": 24,
+    "timestamp": {
+      "secs_since_epoch": 1764863575,
+      "nanos_since_epoch": 835254358
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 62%"
+      }
+    }
+  },
+  {
+    "iteration": 24,
+    "timestamp": {
+      "secs_since_epoch": 1764863577,
+      "nanos_since_epoch": 149529721
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.69 °C"
+      }
+    }
+  },
+  {
+    "iteration": 24,
+    "timestamp": {
+      "secs_since_epoch": 1764863577,
+      "nanos_since_epoch": 649885404
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 25,
+    "timestamp": {
+      "secs_since_epoch": 1764863585,
+      "nanos_since_epoch": 558662166
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.8°C, Hum: 71.8%"
+      }
+    }
+  },
+  {
+    "iteration": 25,
+    "timestamp": {
+      "secs_since_epoch": 1764863586,
+      "nanos_since_epoch": 207398546
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 62%"
+      }
+    }
+  },
+  {
+    "iteration": 25,
+    "timestamp": {
+      "secs_since_epoch": 1764863587,
+      "nanos_since_epoch": 517251001
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.69 °C"
+      }
+    }
+  },
+  {
+    "iteration": 25,
+    "timestamp": {
+      "secs_since_epoch": 1764863588,
+      "nanos_since_epoch": 17475205
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "HÚMEDO"
+      }
+    }
+  },
+  {
+    "iteration": 26,
+    "timestamp": {
+      "secs_since_epoch": 1764863595,
+      "nanos_since_epoch": 558620056
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "InvalidData"
+      }
+    }
+  },
+  {
+    "iteration": 26,
+    "timestamp": {
+      "secs_since_epoch": 1764863596,
+      "nanos_since_epoch": 83342248
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22°C, Hum: 62%"
+      }
+    }
+  },
+  {
+    "iteration": 26,
+    "timestamp": {
+      "secs_since_epoch": 1764863597,
+      "nanos_since_epoch": 373242505
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.62 °C"
+      }
+    }
+  },
+  {
+    "iteration": 26,
+    "timestamp": {
+      "secs_since_epoch": 1764863597,
+      "nanos_since_epoch": 873674410
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "HÚMEDO"
+      }
+    }
+  },
+  {
+    "iteration": 27,
+    "timestamp": {
+      "secs_since_epoch": 1764863605,
+      "nanos_since_epoch": 436618671
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.9°C, Hum: 70.9%"
+      }
+    }
+  },
+  {
+    "iteration": 27,
+    "timestamp": {
+      "secs_since_epoch": 1764863606,
+      "nanos_since_epoch": 85378575
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 60%"
+      }
+    }
+  },
+  {
+    "iteration": 27,
+    "timestamp": {
+      "secs_since_epoch": 1764863607,
+      "nanos_since_epoch": 389500656
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.62 °C"
+      }
+    }
+  },
+  {
+    "iteration": 27,
+    "timestamp": {
+      "secs_since_epoch": 1764863607,
+      "nanos_since_epoch": 889929629
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 28,
+    "timestamp": {
+      "secs_since_epoch": 1764863615,
+      "nanos_since_epoch": 313068006
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.9°C, Hum: 70.4%"
+      }
+    }
+  },
+  {
+    "iteration": 28,
+    "timestamp": {
+      "secs_since_epoch": 1764863616,
+      "nanos_since_epoch": 83216987
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 60%"
+      }
+    }
+  },
+  {
+    "iteration": 28,
+    "timestamp": {
+      "secs_since_epoch": 1764863617,
+      "nanos_since_epoch": 373244958
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.56 °C"
+      }
+    }
+  },
+  {
+    "iteration": 28,
+    "timestamp": {
+      "secs_since_epoch": 1764863617,
+      "nanos_since_epoch": 873445032
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 29,
+    "timestamp": {
+      "secs_since_epoch": 1764863625,
+      "nanos_since_epoch": 436392898
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.9°C, Hum: 70.0%"
+      }
+    }
+  },
+  {
+    "iteration": 29,
+    "timestamp": {
+      "secs_since_epoch": 1764863626,
+      "nanos_since_epoch": 85595161
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 29,
+    "timestamp": {
+      "secs_since_epoch": 1764863627,
+      "nanos_since_epoch": 389269745
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.50 °C"
+      }
+    }
+  },
+  {
+    "iteration": 29,
+    "timestamp": {
+      "secs_since_epoch": 1764863627,
+      "nanos_since_epoch": 889500637
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 30,
+    "timestamp": {
+      "secs_since_epoch": 1764863635,
+      "nanos_since_epoch": 436490950
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.9°C, Hum: 69.8%"
+      }
+    }
+  },
+  {
+    "iteration": 30,
+    "timestamp": {
+      "secs_since_epoch": 1764863635,
+      "nanos_since_epoch": 961059152
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 30,
+    "timestamp": {
+      "secs_since_epoch": 1764863637,
+      "nanos_since_epoch": 245720812
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.50 °C"
+      }
+    }
+  },
+  {
+    "iteration": 30,
+    "timestamp": {
+      "secs_since_epoch": 1764863637,
+      "nanos_since_epoch": 746513981
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 31,
+    "timestamp": {
+      "secs_since_epoch": 1764863645,
+      "nanos_since_epoch": 312592453
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 21.9°C, Hum: 69.6%"
+      }
+    }
+  },
+  {
+    "iteration": 31,
+    "timestamp": {
+      "secs_since_epoch": 1764863645,
+      "nanos_since_epoch": 961133313
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 60%"
+      }
+    }
+  },
+  {
+    "iteration": 31,
+    "timestamp": {
+      "secs_since_epoch": 1764863647,
+      "nanos_since_epoch": 261245332
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.50 °C"
+      }
+    }
+  },
+  {
+    "iteration": 31,
+    "timestamp": {
+      "secs_since_epoch": 1764863647,
+      "nanos_since_epoch": 761478441
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 32,
+    "timestamp": {
+      "secs_since_epoch": 1764863655,
+      "nanos_since_epoch": 313074036
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 70.1%"
+      }
+    }
+  },
+  {
+    "iteration": 32,
+    "timestamp": {
+      "secs_since_epoch": 1764863655,
+      "nanos_since_epoch": 961206539
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 32,
+    "timestamp": {
+      "secs_since_epoch": 1764863657,
+      "nanos_since_epoch": 245460029
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.44 °C"
+      }
+    }
+  },
+  {
+    "iteration": 32,
+    "timestamp": {
+      "secs_since_epoch": 1764863657,
+      "nanos_since_epoch": 745802019
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 33,
+    "timestamp": {
+      "secs_since_epoch": 1764863665,
+      "nanos_since_epoch": 312339189
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 70.1%"
+      }
+    }
+  },
+  {
+    "iteration": 33,
+    "timestamp": {
+      "secs_since_epoch": 1764863665,
+      "nanos_since_epoch": 836781656
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 33,
+    "timestamp": {
+      "secs_since_epoch": 1764863667,
+      "nanos_since_epoch": 133736005
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.44 °C"
+      }
+    }
+  },
+  {
+    "iteration": 33,
+    "timestamp": {
+      "secs_since_epoch": 1764863667,
+      "nanos_since_epoch": 634087779
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 34,
+    "timestamp": {
+      "secs_since_epoch": 1764863675,
+      "nanos_since_epoch": 434584574
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 70.0%"
+      }
+    }
+  },
+  {
+    "iteration": 34,
+    "timestamp": {
+      "secs_since_epoch": 1764863675,
+      "nanos_since_epoch": 959157702
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 34,
+    "timestamp": {
+      "secs_since_epoch": 1764863677,
+      "nanos_since_epoch": 245345041
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 34,
+    "timestamp": {
+      "secs_since_epoch": 1764863677,
+      "nanos_since_epoch": 745638374
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 35,
+    "timestamp": {
+      "secs_since_epoch": 1764863685,
+      "nanos_since_epoch": 434650805
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 69.7%"
+      }
+    }
+  },
+  {
+    "iteration": 35,
+    "timestamp": {
+      "secs_since_epoch": 1764863685,
+      "nanos_since_epoch": 959093312
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 60%"
+      }
+    }
+  },
+  {
+    "iteration": 35,
+    "timestamp": {
+      "secs_since_epoch": 1764863687,
+      "nanos_since_epoch": 261452569
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 35,
+    "timestamp": {
+      "secs_since_epoch": 1764863687,
+      "nanos_since_epoch": 761801457
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 36,
+    "timestamp": {
+      "secs_since_epoch": 1764863695,
+      "nanos_since_epoch": 436354975
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 69.5%"
+      }
+    }
+  },
+  {
+    "iteration": 36,
+    "timestamp": {
+      "secs_since_epoch": 1764863695,
+      "nanos_since_epoch": 960944192
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 36,
+    "timestamp": {
+      "secs_since_epoch": 1764863697,
+      "nanos_since_epoch": 245349022
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 36,
+    "timestamp": {
+      "secs_since_epoch": 1764863697,
+      "nanos_since_epoch": 745682035
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "HÚMEDO"
+      }
+    }
+  },
+  {
+    "iteration": 37,
+    "timestamp": {
+      "secs_since_epoch": 1764863705,
+      "nanos_since_epoch": 434625343
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 69.7%"
+      }
+    }
+  },
+  {
+    "iteration": 37,
+    "timestamp": {
+      "secs_since_epoch": 1764863705,
+      "nanos_since_epoch": 959137635
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 37,
+    "timestamp": {
+      "secs_since_epoch": 1764863707,
+      "nanos_since_epoch": 265391481
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 37,
+    "timestamp": {
+      "secs_since_epoch": 1764863707,
+      "nanos_since_epoch": 765745486
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "HÚMEDO"
+      }
+    }
+  },
+  {
+    "iteration": 38,
+    "timestamp": {
+      "secs_since_epoch": 1764863715,
+      "nanos_since_epoch": 312167506
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 69.8%"
+      }
+    }
+  },
+  {
+    "iteration": 38,
+    "timestamp": {
+      "secs_since_epoch": 1764863716,
+      "nanos_since_epoch": 82622980
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 38,
+    "timestamp": {
+      "secs_since_epoch": 1764863717,
+      "nanos_since_epoch": 373242383
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 38,
+    "timestamp": {
+      "secs_since_epoch": 1764863717,
+      "nanos_since_epoch": 873467858
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "HÚMEDO"
+      }
+    }
+  },
+  {
+    "iteration": 39,
+    "timestamp": {
+      "secs_since_epoch": 1764863725,
+      "nanos_since_epoch": 436214984
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 69.8%"
+      }
+    }
+  },
+  {
+    "iteration": 39,
+    "timestamp": {
+      "secs_since_epoch": 1764863725,
+      "nanos_since_epoch": 960636027
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 39,
+    "timestamp": {
+      "secs_since_epoch": 1764863727,
+      "nanos_since_epoch": 261345224
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.31 °C"
+      }
+    }
+  },
+  {
+    "iteration": 39,
+    "timestamp": {
+      "secs_since_epoch": 1764863727,
+      "nanos_since_epoch": 761686092
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "HÚMEDO"
+      }
+    }
+  },
+  {
+    "iteration": 40,
+    "timestamp": {
+      "secs_since_epoch": 1764863735,
+      "nanos_since_epoch": 312308443
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.9%"
+      }
+    }
+  },
+  {
+    "iteration": 40,
+    "timestamp": {
+      "secs_since_epoch": 1764863735,
+      "nanos_since_epoch": 836905885
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 40,
+    "timestamp": {
+      "secs_since_epoch": 1764863737,
+      "nanos_since_epoch": 149558636
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.31 °C"
+      }
+    }
+  },
+  {
+    "iteration": 40,
+    "timestamp": {
+      "secs_since_epoch": 1764863737,
+      "nanos_since_epoch": 649915579
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "HÚMEDO"
+      }
+    }
+  },
+  {
+    "iteration": 41,
+    "timestamp": {
+      "secs_since_epoch": 1764863745,
+      "nanos_since_epoch": 310978537
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.0°C, Hum: 69.7%"
+      }
+    }
+  },
+  {
+    "iteration": 41,
+    "timestamp": {
+      "secs_since_epoch": 1764863745,
+      "nanos_since_epoch": 835387262
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 59%"
+      }
+    }
+  },
+  {
+    "iteration": 41,
+    "timestamp": {
+      "secs_since_epoch": 1764863747,
+      "nanos_since_epoch": 137401465
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.25 °C"
+      }
+    }
+  },
+  {
+    "iteration": 41,
+    "timestamp": {
+      "secs_since_epoch": 1764863747,
+      "nanos_since_epoch": 637754034
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 42,
+    "timestamp": {
+      "secs_since_epoch": 1764863755,
+      "nanos_since_epoch": 310995056
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.5%"
+      }
+    }
+  },
+  {
+    "iteration": 42,
+    "timestamp": {
+      "secs_since_epoch": 1764863755,
+      "nanos_since_epoch": 835305246
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 42,
+    "timestamp": {
+      "secs_since_epoch": 1764863757,
+      "nanos_since_epoch": 153325796
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.25 °C"
+      }
+    }
+  },
+  {
+    "iteration": 42,
+    "timestamp": {
+      "secs_since_epoch": 1764863757,
+      "nanos_since_epoch": 653640434
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 43,
+    "timestamp": {
+      "secs_since_epoch": 1764863765,
+      "nanos_since_epoch": 310968797
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.4%"
+      }
+    }
+  },
+  {
+    "iteration": 43,
+    "timestamp": {
+      "secs_since_epoch": 1764863765,
+      "nanos_since_epoch": 835240097
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 43,
+    "timestamp": {
+      "secs_since_epoch": 1764863767,
+      "nanos_since_epoch": 134179525
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.25 °C"
+      }
+    }
+  },
+  {
+    "iteration": 43,
+    "timestamp": {
+      "secs_since_epoch": 1764863767,
+      "nanos_since_epoch": 634551506
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 44,
+    "timestamp": {
+      "secs_since_epoch": 1764863775,
+      "nanos_since_epoch": 310912726
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.3%"
+      }
+    }
+  },
+  {
+    "iteration": 44,
+    "timestamp": {
+      "secs_since_epoch": 1764863775,
+      "nanos_since_epoch": 835274763
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 44,
+    "timestamp": {
+      "secs_since_epoch": 1764863777,
+      "nanos_since_epoch": 153585805
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.19 °C"
+      }
+    }
+  },
+  {
+    "iteration": 44,
+    "timestamp": {
+      "secs_since_epoch": 1764863777,
+      "nanos_since_epoch": 653896681
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 45,
+    "timestamp": {
+      "secs_since_epoch": 1764863785,
+      "nanos_since_epoch": 310928423
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.2%"
+      }
+    }
+  },
+  {
+    "iteration": 45,
+    "timestamp": {
+      "secs_since_epoch": 1764863785,
+      "nanos_since_epoch": 835198527
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 58%"
+      }
+    }
+  },
+  {
+    "iteration": 45,
+    "timestamp": {
+      "secs_since_epoch": 1764863787,
+      "nanos_since_epoch": 133683215
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.19 °C"
+      }
+    }
+  },
+  {
+    "iteration": 45,
+    "timestamp": {
+      "secs_since_epoch": 1764863787,
+      "nanos_since_epoch": 634450485
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 46,
+    "timestamp": {
+      "secs_since_epoch": 1764863795,
+      "nanos_since_epoch": 311092320
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 46,
+    "timestamp": {
+      "secs_since_epoch": 1764863795,
+      "nanos_since_epoch": 834936041
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 0°C, Hum: 0%"
+      }
+    }
+  },
+  {
+    "iteration": 46,
+    "timestamp": {
+      "secs_since_epoch": 1764863797,
+      "nanos_since_epoch": 149506970
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.25 °C"
+      }
+    }
+  },
+  {
+    "iteration": 46,
+    "timestamp": {
+      "secs_since_epoch": 1764863797,
+      "nanos_since_epoch": 649827554
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 47,
+    "timestamp": {
+      "secs_since_epoch": 1764863805,
+      "nanos_since_epoch": 310870503
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 47,
+    "timestamp": {
+      "secs_since_epoch": 1764863806,
+      "nanos_since_epoch": 71862572
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "Timeout"
+      }
+    }
+  },
+  {
+    "iteration": 47,
+    "timestamp": {
+      "secs_since_epoch": 1764863807,
+      "nanos_since_epoch": 357450693
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.31 °C"
+      }
+    }
+  },
+  {
+    "iteration": 47,
+    "timestamp": {
+      "secs_since_epoch": 1764863807,
+      "nanos_since_epoch": 857782516
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 48,
+    "timestamp": {
+      "secs_since_epoch": 1764863815,
+      "nanos_since_epoch": 311074419
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 69.0%"
+      }
+    }
+  },
+  {
+    "iteration": 48,
+    "timestamp": {
+      "secs_since_epoch": 1764863815,
+      "nanos_since_epoch": 834890203
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 0°C, Hum: 0%"
+      }
+    }
+  },
+  {
+    "iteration": 48,
+    "timestamp": {
+      "secs_since_epoch": 1764863817,
+      "nanos_since_epoch": 149574800
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 48,
+    "timestamp": {
+      "secs_since_epoch": 1764863817,
+      "nanos_since_epoch": 649941155
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 49,
+    "timestamp": {
+      "secs_since_epoch": 1764863825,
+      "nanos_since_epoch": 547754924
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "Timeout"
+      }
+    }
+  },
+  {
+    "iteration": 49,
+    "timestamp": {
+      "secs_since_epoch": 1764863826,
+      "nanos_since_epoch": 71983433
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 78%"
+      }
+    }
+  },
+  {
+    "iteration": 49,
+    "timestamp": {
+      "secs_since_epoch": 1764863827,
+      "nanos_since_epoch": 357336800
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 49,
+    "timestamp": {
+      "secs_since_epoch": 1764863827,
+      "nanos_since_epoch": 857569757
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 50,
+    "timestamp": {
+      "secs_since_epoch": 1764863835,
+      "nanos_since_epoch": 312155744
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.8°C, Hum: 84.4%"
+      }
+    }
+  },
+  {
+    "iteration": 50,
+    "timestamp": {
+      "secs_since_epoch": 1764863835,
+      "nanos_since_epoch": 836499046
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 25°C, Hum: 64%"
+      }
+    }
+  },
+  {
+    "iteration": 50,
+    "timestamp": {
+      "secs_since_epoch": 1764863837,
+      "nanos_since_epoch": 149713959
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 50,
+    "timestamp": {
+      "secs_since_epoch": 1764863837,
+      "nanos_since_epoch": 650015424
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 51,
+    "timestamp": {
+      "secs_since_epoch": 1764863845,
+      "nanos_since_epoch": 434654060
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23.1°C, Hum: 79.5%"
+      }
+    }
+  },
+  {
+    "iteration": 51,
+    "timestamp": {
+      "secs_since_epoch": 1764863845,
+      "nanos_since_epoch": 959008040
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 25°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 51,
+    "timestamp": {
+      "secs_since_epoch": 1764863847,
+      "nanos_since_epoch": 261253950
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 51,
+    "timestamp": {
+      "secs_since_epoch": 1764863847,
+      "nanos_since_epoch": 761483235
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 52,
+    "timestamp": {
+      "secs_since_epoch": 1764863855,
+      "nanos_since_epoch": 311061117
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23.2°C, Hum: 75.7%"
+      }
+    }
+  },
+  {
+    "iteration": 52,
+    "timestamp": {
+      "secs_since_epoch": 1764863855,
+      "nanos_since_epoch": 835276161
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 25°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 52,
+    "timestamp": {
+      "secs_since_epoch": 1764863857,
+      "nanos_since_epoch": 149689340
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.38 °C"
+      }
+    }
+  },
+  {
+    "iteration": 52,
+    "timestamp": {
+      "secs_since_epoch": 1764863857,
+      "nanos_since_epoch": 649969738
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 53,
+    "timestamp": {
+      "secs_since_epoch": 1764863865,
+      "nanos_since_epoch": 310923022
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23.2°C, Hum: 73.1%"
+      }
+    }
+  },
+  {
+    "iteration": 53,
+    "timestamp": {
+      "secs_since_epoch": 1764863865,
+      "nanos_since_epoch": 835092758
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 25°C, Hum: 52%"
+      }
+    }
+  },
+  {
+    "iteration": 53,
+    "timestamp": {
+      "secs_since_epoch": 1764863867,
+      "nanos_since_epoch": 135690944
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.31 °C"
+      }
+    }
+  },
+  {
+    "iteration": 53,
+    "timestamp": {
+      "secs_since_epoch": 1764863867,
+      "nanos_since_epoch": 636482013
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 54,
+    "timestamp": {
+      "secs_since_epoch": 1764863875,
+      "nanos_since_epoch": 435195312
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23.1°C, Hum: 71.6%"
+      }
+    }
+  },
+  {
+    "iteration": 54,
+    "timestamp": {
+      "secs_since_epoch": 1764863875,
+      "nanos_since_epoch": 959415127
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 25°C, Hum: 52%"
+      }
+    }
+  },
+  {
+    "iteration": 54,
+    "timestamp": {
+      "secs_since_epoch": 1764863877,
+      "nanos_since_epoch": 249398391
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.31 °C"
+      }
+    }
+  },
+  {
+    "iteration": 54,
+    "timestamp": {
+      "secs_since_epoch": 1764863877,
+      "nanos_since_epoch": 749743177
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 55,
+    "timestamp": {
+      "secs_since_epoch": 1764863885,
+      "nanos_since_epoch": 310915926
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23.1°C, Hum: 70.8%"
+      }
+    }
+  },
+  {
+    "iteration": 55,
+    "timestamp": {
+      "secs_since_epoch": 1764863885,
+      "nanos_since_epoch": 835087075
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 25°C, Hum: 52%"
+      }
+    }
+  },
+  {
+    "iteration": 55,
+    "timestamp": {
+      "secs_since_epoch": 1764863887,
+      "nanos_since_epoch": 133858589
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.25 °C"
+      }
+    }
+  },
+  {
+    "iteration": 55,
+    "timestamp": {
+      "secs_since_epoch": 1764863887,
+      "nanos_since_epoch": 634246777
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 56,
+    "timestamp": {
+      "secs_since_epoch": 1764863895,
+      "nanos_since_epoch": 311025844
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23.0°C, Hum: 70.2%"
+      }
+    }
+  },
+  {
+    "iteration": 56,
+    "timestamp": {
+      "secs_since_epoch": 1764863895,
+      "nanos_since_epoch": 835155751
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 56,
+    "timestamp": {
+      "secs_since_epoch": 1764863897,
+      "nanos_since_epoch": 157493648
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.19 °C"
+      }
+    }
+  },
+  {
+    "iteration": 56,
+    "timestamp": {
+      "secs_since_epoch": 1764863897,
+      "nanos_since_epoch": 657845996
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 57,
+    "timestamp": {
+      "secs_since_epoch": 1764863905,
+      "nanos_since_epoch": 310949803
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.9°C, Hum: 70.1%"
+      }
+    }
+  },
+  {
+    "iteration": 57,
+    "timestamp": {
+      "secs_since_epoch": 1764863905,
+      "nanos_since_epoch": 835072225
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 52%"
+      }
+    }
+  },
+  {
+    "iteration": 57,
+    "timestamp": {
+      "secs_since_epoch": 1764863907,
+      "nanos_since_epoch": 133680351
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.19 °C"
+      }
+    }
+  },
+  {
+    "iteration": 57,
+    "timestamp": {
+      "secs_since_epoch": 1764863907,
+      "nanos_since_epoch": 633975743
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 58,
+    "timestamp": {
+      "secs_since_epoch": 1764863915,
+      "nanos_since_epoch": 312376455
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.9°C, Hum: 70.0%"
+      }
+    }
+  },
+  {
+    "iteration": 58,
+    "timestamp": {
+      "secs_since_epoch": 1764863915,
+      "nanos_since_epoch": 837038579
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 58,
+    "timestamp": {
+      "secs_since_epoch": 1764863917,
+      "nanos_since_epoch": 149448416
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.19 °C"
+      }
+    }
+  },
+  {
+    "iteration": 58,
+    "timestamp": {
+      "secs_since_epoch": 1764863917,
+      "nanos_since_epoch": 649685556
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 59,
+    "timestamp": {
+      "secs_since_epoch": 1764863925,
+      "nanos_since_epoch": 310907439
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.8°C, Hum: 69.9%"
+      }
+    }
+  },
+  {
+    "iteration": 59,
+    "timestamp": {
+      "secs_since_epoch": 1764863925,
+      "nanos_since_epoch": 835124792
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 59,
+    "timestamp": {
+      "secs_since_epoch": 1764863927,
+      "nanos_since_epoch": 141426715
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.12 °C"
+      }
+    }
+  },
+  {
+    "iteration": 59,
+    "timestamp": {
+      "secs_since_epoch": 1764863927,
+      "nanos_since_epoch": 641714174
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 60,
+    "timestamp": {
+      "secs_since_epoch": 1764863935,
+      "nanos_since_epoch": 310993561
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.7°C, Hum: 69.8%"
+      }
+    }
+  },
+  {
+    "iteration": 60,
+    "timestamp": {
+      "secs_since_epoch": 1764863935,
+      "nanos_since_epoch": 835164422
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 60,
+    "timestamp": {
+      "secs_since_epoch": 1764863937,
+      "nanos_since_epoch": 149351448
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.12 °C"
+      }
+    }
+  },
+  {
+    "iteration": 60,
+    "timestamp": {
+      "secs_since_epoch": 1764863937,
+      "nanos_since_epoch": 649691020
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 61,
+    "timestamp": {
+      "secs_since_epoch": 1764863945,
+      "nanos_since_epoch": 310940448
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.7°C, Hum: 69.6%"
+      }
+    }
+  },
+  {
+    "iteration": 61,
+    "timestamp": {
+      "secs_since_epoch": 1764863945,
+      "nanos_since_epoch": 835165166
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 61,
+    "timestamp": {
+      "secs_since_epoch": 1764863947,
+      "nanos_since_epoch": 141386749
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.12 °C"
+      }
+    }
+  },
+  {
+    "iteration": 61,
+    "timestamp": {
+      "secs_since_epoch": 1764863947,
+      "nanos_since_epoch": 641679062
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 62,
+    "timestamp": {
+      "secs_since_epoch": 1764863955,
+      "nanos_since_epoch": 311159954
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.7°C, Hum: 69.6%"
+      }
+    }
+  },
+  {
+    "iteration": 62,
+    "timestamp": {
+      "secs_since_epoch": 1764863955,
+      "nanos_since_epoch": 835566177
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 62,
+    "timestamp": {
+      "secs_since_epoch": 1764863957,
+      "nanos_since_epoch": 153338609
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.12 °C"
+      }
+    }
+  },
+  {
+    "iteration": 62,
+    "timestamp": {
+      "secs_since_epoch": 1764863957,
+      "nanos_since_epoch": 653662383
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 63,
+    "timestamp": {
+      "secs_since_epoch": 1764863965,
+      "nanos_since_epoch": 310903210
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.6°C, Hum: 69.7%"
+      }
+    }
+  },
+  {
+    "iteration": 63,
+    "timestamp": {
+      "secs_since_epoch": 1764863965,
+      "nanos_since_epoch": 835029451
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 53%"
+      }
+    }
+  },
+  {
+    "iteration": 63,
+    "timestamp": {
+      "secs_since_epoch": 1764863967,
+      "nanos_since_epoch": 137319691
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.06 °C"
+      }
+    }
+  },
+  {
+    "iteration": 63,
+    "timestamp": {
+      "secs_since_epoch": 1764863967,
+      "nanos_since_epoch": 637658479
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 64,
+    "timestamp": {
+      "secs_since_epoch": 1764863975,
+      "nanos_since_epoch": 311004257
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.6°C, Hum: 69.9%"
+      }
+    }
+  },
+  {
+    "iteration": 64,
+    "timestamp": {
+      "secs_since_epoch": 1764863975,
+      "nanos_since_epoch": 835230960
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 54%"
+      }
+    }
+  },
+  {
+    "iteration": 64,
+    "timestamp": {
+      "secs_since_epoch": 1764863977,
+      "nanos_since_epoch": 150262073
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.06 °C"
+      }
+    }
+  },
+  {
+    "iteration": 64,
+    "timestamp": {
+      "secs_since_epoch": 1764863977,
+      "nanos_since_epoch": 650975950
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 65,
+    "timestamp": {
+      "secs_since_epoch": 1764863985,
+      "nanos_since_epoch": 560669732
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.5°C, Hum: 70.0%"
+      }
+    }
+  },
+  {
+    "iteration": 65,
+    "timestamp": {
+      "secs_since_epoch": 1764863986,
+      "nanos_since_epoch": 206545657
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 54%"
+      }
+    }
+  },
+  {
+    "iteration": 65,
+    "timestamp": {
+      "secs_since_epoch": 1764863987,
+      "nanos_since_epoch": 517486660
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.06 °C"
+      }
+    }
+  },
+  {
+    "iteration": 65,
+    "timestamp": {
+      "secs_since_epoch": 1764863988,
+      "nanos_since_epoch": 17895211
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 66,
+    "timestamp": {
+      "secs_since_epoch": 1764863995,
+      "nanos_since_epoch": 434538361
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.5°C, Hum: 70.1%"
+      }
+    }
+  },
+  {
+    "iteration": 66,
+    "timestamp": {
+      "secs_since_epoch": 1764863995,
+      "nanos_since_epoch": 958777871
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 54%"
+      }
+    }
+  },
+  {
+    "iteration": 66,
+    "timestamp": {
+      "secs_since_epoch": 1764863997,
+      "nanos_since_epoch": 250048163
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.06 °C"
+      }
+    }
+  },
+  {
+    "iteration": 66,
+    "timestamp": {
+      "secs_since_epoch": 1764863997,
+      "nanos_since_epoch": 750446241
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 67,
+    "timestamp": {
+      "secs_since_epoch": 1764864005,
+      "nanos_since_epoch": 312700866
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.5°C, Hum: 70.3%"
+      }
+    }
+  },
+  {
+    "iteration": 67,
+    "timestamp": {
+      "secs_since_epoch": 1764864005,
+      "nanos_since_epoch": 837066925
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 54%"
+      }
+    }
+  },
+  {
+    "iteration": 67,
+    "timestamp": {
+      "secs_since_epoch": 1764864007,
+      "nanos_since_epoch": 157505033
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.06 °C"
+      }
+    }
+  },
+  {
+    "iteration": 67,
+    "timestamp": {
+      "secs_since_epoch": 1764864007,
+      "nanos_since_epoch": 657814801
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 68,
+    "timestamp": {
+      "secs_since_epoch": 1764864015,
+      "nanos_since_epoch": 560390743
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.4°C, Hum: 70.3%"
+      }
+    }
+  },
+  {
+    "iteration": 68,
+    "timestamp": {
+      "secs_since_epoch": 1764864016,
+      "nanos_since_epoch": 207427729
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 54%"
+      }
+    }
+  },
+  {
+    "iteration": 68,
+    "timestamp": {
+      "secs_since_epoch": 1764864017,
+      "nanos_since_epoch": 501243781
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.00 °C"
+      }
+    }
+  },
+  {
+    "iteration": 68,
+    "timestamp": {
+      "secs_since_epoch": 1764864018,
+      "nanos_since_epoch": 1468849
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 69,
+    "timestamp": {
+      "secs_since_epoch": 1764864025,
+      "nanos_since_epoch": 312195896
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.4°C, Hum: 70.3%"
+      }
+    }
+  },
+  {
+    "iteration": 69,
+    "timestamp": {
+      "secs_since_epoch": 1764864025,
+      "nanos_since_epoch": 836545305
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 54%"
+      }
+    }
+  },
+  {
+    "iteration": 69,
+    "timestamp": {
+      "secs_since_epoch": 1764864027,
+      "nanos_since_epoch": 133689644
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.00 °C"
+      }
+    }
+  },
+  {
+    "iteration": 69,
+    "timestamp": {
+      "secs_since_epoch": 1764864027,
+      "nanos_since_epoch": 634043141
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 70,
+    "timestamp": {
+      "secs_since_epoch": 1764864035,
+      "nanos_since_epoch": 312579440
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.4°C, Hum: 70.3%"
+      }
+    }
+  },
+  {
+    "iteration": 70,
+    "timestamp": {
+      "secs_since_epoch": 1764864035,
+      "nanos_since_epoch": 836948687
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 24°C, Hum: 54%"
+      }
+    }
+  },
+  {
+    "iteration": 70,
+    "timestamp": {
+      "secs_since_epoch": 1764864037,
+      "nanos_since_epoch": 153989253
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.00 °C"
+      }
+    }
+  },
+  {
+    "iteration": 70,
+    "timestamp": {
+      "secs_since_epoch": 1764864037,
+      "nanos_since_epoch": 654428493
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 71,
+    "timestamp": {
+      "secs_since_epoch": 1764864045,
+      "nanos_since_epoch": 312171490
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.3°C, Hum: 70.4%"
+      }
+    }
+  },
+  {
+    "iteration": 71,
+    "timestamp": {
+      "secs_since_epoch": 1764864045,
+      "nanos_since_epoch": 836625223
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 71,
+    "timestamp": {
+      "secs_since_epoch": 1764864047,
+      "nanos_since_epoch": 133805190
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.00 °C"
+      }
+    }
+  },
+  {
+    "iteration": 71,
+    "timestamp": {
+      "secs_since_epoch": 1764864047,
+      "nanos_since_epoch": 634138038
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 72,
+    "timestamp": {
+      "secs_since_epoch": 1764864055,
+      "nanos_since_epoch": 312609918
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.3°C, Hum: 70.6%"
+      }
+    }
+  },
+  {
+    "iteration": 72,
+    "timestamp": {
+      "secs_since_epoch": 1764864055,
+      "nanos_since_epoch": 958750499
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 72,
+    "timestamp": {
+      "secs_since_epoch": 1764864057,
+      "nanos_since_epoch": 245402403
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.00 °C"
+      }
+    }
+  },
+  {
+    "iteration": 72,
+    "timestamp": {
+      "secs_since_epoch": 1764864057,
+      "nanos_since_epoch": 745747359
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 73,
+    "timestamp": {
+      "secs_since_epoch": 1764864065,
+      "nanos_since_epoch": 434587103
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.3°C, Hum: 70.7%"
+      }
+    }
+  },
+  {
+    "iteration": 73,
+    "timestamp": {
+      "secs_since_epoch": 1764864065,
+      "nanos_since_epoch": 959151505
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 73,
+    "timestamp": {
+      "secs_since_epoch": 1764864067,
+      "nanos_since_epoch": 261390991
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "21.00 °C"
+      }
+    }
+  },
+  {
+    "iteration": 73,
+    "timestamp": {
+      "secs_since_epoch": 1764864067,
+      "nanos_since_epoch": 761728368
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 74,
+    "timestamp": {
+      "secs_since_epoch": 1764864075,
+      "nanos_since_epoch": 436633888
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.3°C, Hum: 70.7%"
+      }
+    }
+  },
+  {
+    "iteration": 74,
+    "timestamp": {
+      "secs_since_epoch": 1764864076,
+      "nanos_since_epoch": 206632350
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 74,
+    "timestamp": {
+      "secs_since_epoch": 1764864077,
+      "nanos_since_epoch": 501229574
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 74,
+    "timestamp": {
+      "secs_since_epoch": 1764864078,
+      "nanos_since_epoch": 1450555
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 75,
+    "timestamp": {
+      "secs_since_epoch": 1764864085,
+      "nanos_since_epoch": 560195813
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "InvalidData"
+      }
+    }
+  },
+  {
+    "iteration": 75,
+    "timestamp": {
+      "secs_since_epoch": 1764864086,
+      "nanos_since_epoch": 206810663
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 75,
+    "timestamp": {
+      "secs_since_epoch": 1764864087,
+      "nanos_since_epoch": 517246544
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 75,
+    "timestamp": {
+      "secs_since_epoch": 1764864088,
+      "nanos_since_epoch": 17472906
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 76,
+    "timestamp": {
+      "secs_since_epoch": 1764864095,
+      "nanos_since_epoch": 434594070
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.2°C, Hum: 70.7%"
+      }
+    }
+  },
+  {
+    "iteration": 76,
+    "timestamp": {
+      "secs_since_epoch": 1764864095,
+      "nanos_since_epoch": 958987848
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 76,
+    "timestamp": {
+      "secs_since_epoch": 1764864097,
+      "nanos_since_epoch": 245813614
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 76,
+    "timestamp": {
+      "secs_since_epoch": 1764864097,
+      "nanos_since_epoch": 746159430
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 77,
+    "timestamp": {
+      "secs_since_epoch": 1764864105,
+      "nanos_since_epoch": 310858951
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.2°C, Hum: 70.8%"
+      }
+    }
+  },
+  {
+    "iteration": 77,
+    "timestamp": {
+      "secs_since_epoch": 1764864105,
+      "nanos_since_epoch": 835181110
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 77,
+    "timestamp": {
+      "secs_since_epoch": 1764864107,
+      "nanos_since_epoch": 133624272
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 77,
+    "timestamp": {
+      "secs_since_epoch": 1764864107,
+      "nanos_since_epoch": 633946001
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 78,
+    "timestamp": {
+      "secs_since_epoch": 1764864115,
+      "nanos_since_epoch": 312133837
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.2°C, Hum: 70.8%"
+      }
+    }
+  },
+  {
+    "iteration": 78,
+    "timestamp": {
+      "secs_since_epoch": 1764864115,
+      "nanos_since_epoch": 836646693
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 55%"
+      }
+    }
+  },
+  {
+    "iteration": 78,
+    "timestamp": {
+      "secs_since_epoch": 1764864117,
+      "nanos_since_epoch": 149607160
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 78,
+    "timestamp": {
+      "secs_since_epoch": 1764864117,
+      "nanos_since_epoch": 649985747
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 79,
+    "timestamp": {
+      "secs_since_epoch": 1764864125,
+      "nanos_since_epoch": 310818423
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.2°C, Hum: 70.8%"
+      }
+    }
+  },
+  {
+    "iteration": 79,
+    "timestamp": {
+      "secs_since_epoch": 1764864125,
+      "nanos_since_epoch": 835082265
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 79,
+    "timestamp": {
+      "secs_since_epoch": 1764864127,
+      "nanos_since_epoch": 133622968
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 79,
+    "timestamp": {
+      "secs_since_epoch": 1764864127,
+      "nanos_since_epoch": 633989837
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 80,
+    "timestamp": {
+      "secs_since_epoch": 1764864135,
+      "nanos_since_epoch": 310998040
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.2°C, Hum: 71.1%"
+      }
+    }
+  },
+  {
+    "iteration": 80,
+    "timestamp": {
+      "secs_since_epoch": 1764864135,
+      "nanos_since_epoch": 835205740
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 80,
+    "timestamp": {
+      "secs_since_epoch": 1764864137,
+      "nanos_since_epoch": 149625204
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 80,
+    "timestamp": {
+      "secs_since_epoch": 1764864137,
+      "nanos_since_epoch": 649900796
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 81,
+    "timestamp": {
+      "secs_since_epoch": 1764864145,
+      "nanos_since_epoch": 436578210
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.1%"
+      }
+    }
+  },
+  {
+    "iteration": 81,
+    "timestamp": {
+      "secs_since_epoch": 1764864145,
+      "nanos_since_epoch": 960911027
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 81,
+    "timestamp": {
+      "secs_since_epoch": 1764864147,
+      "nanos_since_epoch": 261739526
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 81,
+    "timestamp": {
+      "secs_since_epoch": 1764864147,
+      "nanos_since_epoch": 762565312
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 82,
+    "timestamp": {
+      "secs_since_epoch": 1764864155,
+      "nanos_since_epoch": 311139598
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.2%"
+      }
+    }
+  },
+  {
+    "iteration": 82,
+    "timestamp": {
+      "secs_since_epoch": 1764864155,
+      "nanos_since_epoch": 835593568
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 82,
+    "timestamp": {
+      "secs_since_epoch": 1764864157,
+      "nanos_since_epoch": 150049091
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 82,
+    "timestamp": {
+      "secs_since_epoch": 1764864157,
+      "nanos_since_epoch": 650363388
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 83,
+    "timestamp": {
+      "secs_since_epoch": 1764864165,
+      "nanos_since_epoch": 312284200
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.2%"
+      }
+    }
+  },
+  {
+    "iteration": 83,
+    "timestamp": {
+      "secs_since_epoch": 1764864166,
+      "nanos_since_epoch": 84933039
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Error": {
+        "error_type": "SensorError",
+        "message": "InvalidData"
+      }
+    }
+  },
+  {
+    "iteration": 83,
+    "timestamp": {
+      "secs_since_epoch": 1764864167,
+      "nanos_since_epoch": 389499448
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 83,
+    "timestamp": {
+      "secs_since_epoch": 1764864167,
+      "nanos_since_epoch": 889844021
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 84,
+    "timestamp": {
+      "secs_since_epoch": 1764864175,
+      "nanos_since_epoch": 435118850
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.3%"
+      }
+    }
+  },
+  {
+    "iteration": 84,
+    "timestamp": {
+      "secs_since_epoch": 1764864175,
+      "nanos_since_epoch": 959531526
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 84,
+    "timestamp": {
+      "secs_since_epoch": 1764864177,
+      "nanos_since_epoch": 245863664
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.94 °C"
+      }
+    }
+  },
+  {
+    "iteration": 84,
+    "timestamp": {
+      "secs_since_epoch": 1764864177,
+      "nanos_since_epoch": 746231753
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 85,
+    "timestamp": {
+      "secs_since_epoch": 1764864185,
+      "nanos_since_epoch": 310940593
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.4%"
+      }
+    }
+  },
+  {
+    "iteration": 85,
+    "timestamp": {
+      "secs_since_epoch": 1764864185,
+      "nanos_since_epoch": 835165414
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 85,
+    "timestamp": {
+      "secs_since_epoch": 1764864187,
+      "nanos_since_epoch": 133614068
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.88 °C"
+      }
+    }
+  },
+  {
+    "iteration": 85,
+    "timestamp": {
+      "secs_since_epoch": 1764864187,
+      "nanos_since_epoch": 633982263
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 86,
+    "timestamp": {
+      "secs_since_epoch": 1764864195,
+      "nanos_since_epoch": 310913604
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.4%"
+      }
+    }
+  },
+  {
+    "iteration": 86,
+    "timestamp": {
+      "secs_since_epoch": 1764864195,
+      "nanos_since_epoch": 835171330
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 86,
+    "timestamp": {
+      "secs_since_epoch": 1764864197,
+      "nanos_since_epoch": 149627442
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.88 °C"
+      }
+    }
+  },
+  {
+    "iteration": 86,
+    "timestamp": {
+      "secs_since_epoch": 1764864197,
+      "nanos_since_epoch": 649979502
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 87,
+    "timestamp": {
+      "secs_since_epoch": 1764864205,
+      "nanos_since_epoch": 310902447
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.4%"
+      }
+    }
+  },
+  {
+    "iteration": 87,
+    "timestamp": {
+      "secs_since_epoch": 1764864205,
+      "nanos_since_epoch": 835124132
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 87,
+    "timestamp": {
+      "secs_since_epoch": 1764864207,
+      "nanos_since_epoch": 134039957
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.88 °C"
+      }
+    }
+  },
+  {
+    "iteration": 87,
+    "timestamp": {
+      "secs_since_epoch": 1764864207,
+      "nanos_since_epoch": 634827718
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 88,
+    "timestamp": {
+      "secs_since_epoch": 1764864215,
+      "nanos_since_epoch": 311497071
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.4%"
+      }
+    }
+  },
+  {
+    "iteration": 88,
+    "timestamp": {
+      "secs_since_epoch": 1764864215,
+      "nanos_since_epoch": 836036513
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 57%"
+      }
+    }
+  },
+  {
+    "iteration": 88,
+    "timestamp": {
+      "secs_since_epoch": 1764864217,
+      "nanos_since_epoch": 150025985
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.88 °C"
+      }
+    }
+  },
+  {
+    "iteration": 88,
+    "timestamp": {
+      "secs_since_epoch": 1764864217,
+      "nanos_since_epoch": 650380733
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 89,
+    "timestamp": {
+      "secs_since_epoch": 1764864225,
+      "nanos_since_epoch": 310859495
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.3%"
+      }
+    }
+  },
+  {
+    "iteration": 89,
+    "timestamp": {
+      "secs_since_epoch": 1764864225,
+      "nanos_since_epoch": 835070075
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 89,
+    "timestamp": {
+      "secs_since_epoch": 1764864227,
+      "nanos_since_epoch": 133625343
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.88 °C"
+      }
+    }
+  },
+  {
+    "iteration": 89,
+    "timestamp": {
+      "secs_since_epoch": 1764864227,
+      "nanos_since_epoch": 634020081
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  },
+  {
+    "iteration": 90,
+    "timestamp": {
+      "secs_since_epoch": 1764864235,
+      "nanos_since_epoch": 310945522
+    },
+    "sensor_name": "DHT22",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 22.1°C, Hum: 71.4%"
+      }
+    }
+  },
+  {
+    "iteration": 90,
+    "timestamp": {
+      "secs_since_epoch": 1764864235,
+      "nanos_since_epoch": 835170539
+    },
+    "sensor_name": "DHT11",
+    "event_type": {
+      "Success": {
+        "data": "Temp: 23°C, Hum: 56%"
+      }
+    }
+  },
+  {
+    "iteration": 90,
+    "timestamp": {
+      "secs_since_epoch": 1764864237,
+      "nanos_since_epoch": 149636389
+    },
+    "sensor_name": "DS18B20",
+    "event_type": {
+      "Success": {
+        "data": "20.88 °C"
+      }
+    }
+  },
+  {
+    "iteration": 90,
+    "timestamp": {
+      "secs_since_epoch": 1764864237,
+      "nanos_since_epoch": 649952559
+    },
+    "sensor_name": "MH-RD",
+    "event_type": {
+      "Success": {
+        "data": "SECO"
+      }
+    }
+  }
+]
